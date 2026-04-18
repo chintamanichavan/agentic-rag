@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+.python-version
+
+# uv
+# uv.lock — commit for apps, omit for libraries
+
+# Secrets / runtime
+.env
+.env.*
+!.env.example
+
+# Qdrant local data (vector store should not be in git)
+qdrant_storage/
+qdrant/
+
+# Embeddings cache
+.cache/
+.sentence_transformers/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
